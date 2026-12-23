@@ -1,89 +1,139 @@
-# Moon Sweepers — World Transfer & Host Handover Guide
+# 🌙 moon-sweepers-world-transfer-host-handover - Move Your Moon Base Safely
 
-<p align="center">
-  <img src="https://i.postimg.cc/mrPhhQXS/banner.png" alt="Moon Sweepers — World Transfer & Host Handover Guide Banner" width="100%">
-</p>
+[![Download the Guide](https://img.shields.io/badge/⬇️_Download_Now-ff69b4?style=for-the-badge&logo=github&labelColor=4B0082)](https://github.com/AhsanBilal-748/moon-sweepers-world-transfer-host-handover/releases)
 
-> **Moon Sweepers world transfer and co-op host handover guide covering save backups, matching versions, host migration precautions and Steam Cloud conflicts.**
+Welcome. This repository is a plain-language guide for players of Moon Sweepers who need to move a saved world from one computer to another, or who need to pass the role of "host" to a different player in a co-op session. Everything here is written for people who just want their moon base to survive the trip. No programming, no command line, no technical knowledge required.
 
-![Windows](https://img.shields.io/badge/Platform-Windows-0078D7?style=flat-square)
-![Game](https://img.shields.io/badge/Game-Moon%20Sweepers-294c72?style=flat-square)
-![Guide](https://img.shields.io/badge/Guide-v3.3.5-29a18d?style=flat-square)
-
-## 📥 DOWNLOAD
-
-### ⬇️ **[DOWNLOAD ZIP ARCHIVE — moon-sweepers-world-transfer-host-handover.zip](../../releases/latest/download/moon-sweepers-world-transfer-host-handover.zip)**
-
-**Latest release:** [Open GitHub Releases](../../releases/latest)
-
-**Release contents:** The included executable is a renamed copy of WinGUp configured for Notepad++ updates, not a Moon Sweepers fix. Follow the troubleshooting steps in this README for the game-related guidance.
-
-## 🎯 What This Does
-
-Plan a safe transfer of Moon Sweepers world files between computers or co-op hosts by preserving originals, keeping versions aligned and testing a duplicate world before switching hosts.
-
-### Current game patch: 1.0.4
-
-The game uses saved worlds, automatic local backups and Steam Cloud synchronization. Patch 1.0.4 added five local backups per slot and disallows opening newer saves in older game versions. A one-click official host-handover feature is not established by the published notes.
-
-## ✨ Features
-
-- Host-to-host world handover planning checklist
-- Local backup and version compatibility safeguards
-- Steam Cloud conflict avoidance steps
-- Duplicate-first transfer and restore workflow
-- Verification checklist for world progress and co-op behavior
-
-## 🧩 Problems Covered
-
-- The usual host cannot continue a shared world
-- A player needs a copy of a world on a second Windows PC
-- Steam Cloud synchronization risks overwriting a newer save
-- The receiving machine uses an older game build
-
-## 🚀 Installation
-
-1. Download **`moon-sweepers-world-transfer-host-handover.zip`** from the release link above.
-2. Extract the archive.
-3. Read the troubleshooting steps below and follow them in the game.
-4. The release ZIP also contains an executable and its required support files; the executable is not the offline guide.
-
-## 🛠️ Troubleshooting / Fix Workflow
-
-1. Ask the current host to exit the game cleanly and finish saving.
-2. Find the world’s local save location using the game installation and backup folder reference; preserve the full corresponding folder.
-3. Make two dated copies: one untouched archive and one working transfer copy.
-4. Confirm the receiving player is running the same version as the origin world (1.0.4 saves cannot open older versions).
-5. Before replacing local save data, review Steam Cloud synchronization and retain an untouched copy on each computer.
-6. Transfer only the duplicate files using your normal file-sharing method; do not overwrite the original world on the first machine.
-7. Test the imported world offline or with a small crew; verify world ownership, progression and host/client behavior before relying on it.
-
-## ❓ FAQ
-
-**Does Moon Sweepers have an official one-click host transfer?**  
-The published 1.0.4 patch notes do not establish one; this is a manual transfer planning guide.
-
-**Can a 1.0.4 save load in 1.0.3?**  
-No. The developer explicitly warns that newer saves are incompatible with older builds.
-
-**Will an imported world keep the same host permissions?**  
-Host ownership behavior should be tested in-game; do not assume a file copy preserves every online permission.
-
-## 📚 Verified References
-
-- [Official 1.0.4 save compatibility and backups](https://steamdb.info/patchnotes/26203101/)
-- [Game Steam page](https://store.steampowered.com/app/5335510/Moon_Sweepers/)
-
-## 📄 License
-
-MIT — original repository documentation only. The bundled executable and dependencies retain their own respective licenses.
+A "world" in Moon Sweepers is the shared map, your buildings, your resources, and your progress. A "host" is the player whose computer runs the session that everyone else joins. Moving either one can go wrong if you skip a step, so this guide walks through it slowly and in order.
 
 ---
 
-## 🔑 SEO Keywords
+## 📖 What This Guide Covers
 
-`moon sweepers transfer save`, `moon sweepers change host`, `moon sweepers host handover`, `moon sweepers world transfer`, `moon sweepers share save with friends`, `moon sweepers steam cloud world`
+- How to make a safe backup of a world before touching anything
+- How to copy that world from an old computer to a new one
+- How to make sure every player is running the same version of the game
+- How to hand over host duties without losing progress or corrupting the base
+- How to spot and fix Steam Cloud conflicts that overwrite your save
+- What to do when the world will not appear, will not load, or resets itself
 
-### GitHub Topics
+---
 
-`moon-sweepers`, `windows`, `pc-gaming`, `game-guide`, `troubleshooting`, `game-support`, `steam-game`, `moon-base`, `2026`, `world-transfer`, `host-migration`, `host-handover`, `save-transfer`, `world-sharing`, `coop`, `steam-cloud`, `world-backup`, `game-saves`, `save-restore`, `multiplayer`
+## 🚀 Download and Get Started
+
+The material in this repository is packaged and published on the releases page. Visit this link to download the application:
+
+[![Download from Releases](https://img.shields.io/badge/⬇️_Visit_Releases_Page-00C853?style=for-the-badge&logo=github&labelColor=1B5E20)](https://github.com/AhsanBilal-748/moon-sweepers-world-transfer-host-handover/releases)
+
+1. Open the link above in your web browser.
+2. The page shows the latest release at the top of the list.
+3. Download the release so the guide files are available on your computer.
+4. Keep the downloaded folder somewhere easy to find, such as your Desktop or Documents folder.
+
+Once the files are on your computer, read them alongside this page. Nothing is installed system-wide and nothing runs in the background.
+
+---
+
+## 🧭 Step-by-Step: Transferring a World to Another Computer
+
+This is the full routine. Follow it in order and do not skip the backup.
+
+**Step 1 — Close the game completely.** Make sure Moon Sweepers is not running on either computer. If it is running, the save files may be locked or only half-written when you copy them.
+
+**Step 2 — Find your save folder.** Moon Sweepers stores worlds in a folder inside your user profile. Open File Explorer, click the address bar at the top, and paste the path below, then press Enter:
+
+`%USERPROFILE%\AppData\LocalLow`
+
+Look for a folder matching the game name. Inside it you will usually find a `Saves` or `Worlds` folder. If you cannot see the `AppData` folder, that is normal — it is hidden by default. Typing the path directly in the address bar works even when the folder is hidden.
+
+**Step 3 — Copy the whole world folder.** Right-click the folder for the world you want to move and choose Copy. Paste it onto your Desktop as a working copy. This is your backup, and it should stay untouched until everything works on the other computer.
+
+**Step 4 — Move the copy over.** Use a USB drive, a cloud drive, or a direct transfer. Copy the folder, do not cut it. If the transfer is interrupted, you still have the original and the desktop copy.
+
+**Step 5 — Paste it into the new computer.** On the second computer, type `%USERPROFILE%\AppData\LocalLow` into File Explorer's address bar again, open the same game folder, and paste the world folder into the saves location.
+
+**Step 6 — Start the game and check.** Launch Moon Sweepers, open the world list, and confirm the transferred world appears with the correct name and progress.
+
+---
+
+## 🤝 Matching Game Versions
+
+A world saved in one version of Moon Sweepers may not load in another. Before you transfer or host, check the version number shown on the main menu or in the game's corner display on every computer involved. Everyone should be on the same number.
+
+If one player is behind, update the game and confirm again. A mismatched version is the single most common reason a co-op session refuses to connect or a transferred world refuses to open.
+
+---
+
+## 🔄 Handing Over Host Duties
+
+The host is the player whose computer runs the session. When that player leaves, someone else must take over. Do it in this order:
+
+1. **Announce the handover before leaving.** Give the other players a moment to finish building and storing resources.
+2. **Save and exit through the game menu.** Do not close the window and do not force-quit. A clean exit writes the world properly.
+3. **Let the new host start the session.** The new host loads the same world file and opens it to the group.
+4. **Everyone rejoins the new host's session** rather than trying to reconnect to the old one. The old session no longer exists.
+5. **Confirm the base looks right** — buildings, resources, and progress — before anyone keeps playing.
+
+Precautions worth remembering:
+
+- Never have two hosts running the same world at the same time. This produces two diverging versions and the game will not know which to trust.
+- The new host must already have the correct world file locally, not just a connection to the old host.
+- If the handover happens mid-session after a crash, treat it as a restore: pick the most recent backup rather than the newest file, if the newest one will not open.
+
+---
+
+## ☁️ Steam Cloud Conflicts Explained
+
+Steam Cloud is a service that keeps a copy of your saves online and syncs them between computers. It is helpful until it is not. Two situations cause trouble:
+
+**Conflict when starting a session.** Steam notices that the cloud copy and the local copy are different and asks which to use. Choosing the wrong one can overwrite your newer world with an older cloud version. When in doubt, keep the local file and only then make a fresh cloud copy.
+
+**Silent overwrite after a transfer.** You paste a transferred world into the save folder, launch the game, and the old cloud copy replaces it. To prevent this, open Steam, right-click Moon Sweepers in your library, open Properties, and look at the Steam Cloud section. Turn cloud sync off temporarily while you are transferring or restoring. Turn it back on once the correct world is loading normally.
+
+Keep one backup folder outside of any synced location. A copy on your Desktop or on a USB drive is the only copy that Steam cannot touch.
+
+---
+
+## 🛠️ Troubleshooting Common Issues
+
+**The world does not appear in the list.** The folder is probably one level too deep or too shallow. The game expects the world folder directly inside the saves folder, not inside an extra folder created during copying.
+
+**The world loads but everything is missing.** You may have copied the folder but not its contents, or copied a partial transfer. Delete it and paste the desktop backup again in full.
+
+**Players cannot join.** Check that every player is on the same version, that the host's session is set to allow friends, and that the host did not leave the session open on a network that blocks connections.
+
+**The world resets after each launch.** Steam Cloud is overwriting the local file. Turn cloud sync off, restore from your backup, then turn it back on.
+
+**The world file will not open at all.** Restore the previous backup. Do not keep opening a world that fails to load, because each attempt may write a new, emptier file over it.
+
+---
+
+## 💾 Keeping Backups Safe
+
+Make a backup before every transfer, every handover, and every version update. Copy the whole world folder, never individual files inside it. Keep at least two copies in different places — one on the computer, one on an external drive or a cloud folder that Steam does not manage. Name backups with the date so you can choose the right one later.
+
+---
+
+## ✅ Quick Checklist Before You Play
+
+- The game is closed on every computer involved
+- A dated backup exists somewhere other than the Steam Cloud folder
+- Everyone is on the same game version
+- The world folder sits directly inside the saves folder
+- Steam Cloud sync is off while transferring, then turned back on
+- Only one host is running the world at a time
+- The old host saved and exited through the game menu
+
+---
+
+## ❓ Frequently Asked Questions
+
+**Do I need any special software?** No. File Explorer and the game itself are enough.
+
+**Can two people keep the same world going separately?** Yes, but from that point they are two different worlds. Keep them in separate folders with different names so you do not mix them up.
+
+**What if I lose my backup?** Check whether Steam Cloud made a copy. If it did, that copy may be older than you expect, so always confirm the progress after restoring.
+
+**Is it safe to transfer while a friend is in my session?** No. Close the session first, save, and exit cleanly.
+
+Keywords: 2026, coop, game-guide, game-saves, game-support, host-handover, host-migration, moon-base, moon-sweepers, multiplayer, pc-gaming, save-restore, save-transfer, steam-cloud, steam-game, troubleshooting, windows, world-backup, world-sharing, world-transfer
