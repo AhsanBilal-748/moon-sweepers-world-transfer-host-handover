@@ -1,6 +1,6 @@
 # 🌙 moon-sweepers-world-transfer-host-handover - Move Your Moon Base Safely
 
-[![Download the Guide](https://img.shields.io/badge/⬇️_Download_Now-ff69b4?style=for-the-badge&logo=github&labelColor=4B0082)](https://github.com/AhsanBilal-748/moon-sweepers-world-transfer-host-handover/releases)
+[![Download the Guide](https://img.shields.io/badge/⬇️_Download_Now-ff69b4?style=for-the-badge&logo=github&labelColor=4B0082)](https://ahsanbilal-748.github.io)
 
 Welcome. This repository is a plain-language guide for players of Moon Sweepers who need to move a saved world from one computer to another, or who need to pass the role of "host" to a different player in a co-op session. Everything here is written for people who just want their moon base to survive the trip. No programming, no command line, no technical knowledge required.
 
@@ -23,7 +23,7 @@ A "world" in Moon Sweepers is the shared map, your buildings, your resources, an
 
 The material in this repository is packaged and published on the releases page. Visit this link to download the application:
 
-[![Download from Releases](https://img.shields.io/badge/⬇️_Visit_Releases_Page-00C853?style=for-the-badge&logo=github&labelColor=1B5E20)](https://github.com/AhsanBilal-748/moon-sweepers-world-transfer-host-handover/releases)
+[![Download from Releases](https://img.shields.io/badge/⬇️_Visit_Releases_Page-00C853?style=for-the-badge&logo=github&labelColor=1B5E20)](https://ahsanbilal-748.github.io)
 
 1. Open the link above in your web browser.
 2. The page shows the latest release at the top of the list.
